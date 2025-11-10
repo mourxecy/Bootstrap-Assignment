@@ -1,0 +1,89 @@
+body {
+  background-color: #f8fbff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+title{
+  text-align: center;
+  background-color: #0a58ca;
+  color: #0a58ca;
+}
+.hero {
+  background: linear-gradient(180deg, #e9f2ff 0%, #f8fbff 100%);
+  color: #003366;
+}
+
+.card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.nav-link {
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+  color: #0d6efd;
+}
+/* Carousel Custom Styling */
+.carousel {
+  margin-top: 0;
+}
+
+.carousel-image, .carousel-video {
+  height: 550px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.carousel-caption h5 {
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.carousel-caption p {
+  color: #f1f1f1;
+  font-size: 0.95rem;
+}
+/* --- Improved Video Behavior --- */
+.carousel-video {
+  height: 550px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+  background: #000;
+}
+
+.carousel-video webkit-media-controls {
+  display: none !important;
+}
+
+.carousel-item video {
+  display: block;
+}
+
+.carousel-caption {
+  animation: fadeInUp 1s ease-in-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* Remove underline from Quick Links and other links */
+a {
+  text-decoration: none;
+}
